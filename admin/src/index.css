@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{
+    font-family: outfit;
+}
+.active{
+    background-color: #ffebf5;
+    border-color: #c586A5;
+}
+select,input,textarea{
+    border:1px solid #c586A5;
+    outline: #c586A5;
+    border-radius: 4px;
+}
